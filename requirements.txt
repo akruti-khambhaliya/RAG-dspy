@@ -1,0 +1,14 @@
+dspy
+sentence-transformers
+faiss-cpu
+rank-bm25
+pypdf
+python-docx
+pyyaml
+pandas
+python-dotenv
+pytest
+numpy<2.0
+chromadb
+fastapi
+uvicorn
